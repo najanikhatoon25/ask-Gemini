@@ -15,7 +15,7 @@ button.addEventListener("click", async () => {
 
     try {
 
-        const res = await fetch("/ask", {
+        const res = await fetch("https://ask-gemini.onrender.com/ask", {
 
             method: "POST",
 
